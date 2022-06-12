@@ -16,10 +16,18 @@ Only the [official OpenXR branch of OpenComposite](https://gitlab.com/znixian/Op
 
 # Installing
 
-Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](https://github.com/mbucchia/Pimax-OpenXR/releases).
+Latest download: [0.1.6](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.1.6/PimaxXR-0.1.6.msi)
+
+Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](https://github.com/mbucchia/Pimax-OpenXR/releases), under **Assets**.
 
 Once installed, the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu) can be used to switch between PimaxXR and the StreamVR runtime.
 
 # Removal
 
 To uninstall, please use _Add or remove programs_ and search for "PimaxXR". Make sure to re-enable SteamVR as your OpenXR runtime from the SteamVR _Settings_ -> _Developer_ -> _Set SteamVR as OpenXR runtime_.
+
+# Having issues?
+
+If you are having issues, please visit the [Issues page](https://github.com/mbucchia/Pimax-OpenXR/issues) to look at existing support requests or to file a new one.
+
+**IMPORTANT**: When filing issues, please make sure to include the `pimax-openxr.log` log file. It can be opened from the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu). Additionally, providing a [[full capture trace|Capturing debug traces]] is greatly helpful. Issues filed without sufficient information will not be addressed.
