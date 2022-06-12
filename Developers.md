@@ -23,7 +23,7 @@ The following features are not supported:
 | XrAction (motion controllers support) | - | Not planned |
 | Parallel projections | - | Investigating |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
-| Eye tracking | `XR_EXT_eye_gaze_interaction` | Not planned |
+| Eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
 | OpenGL | `XR_KHR_opengl_enable` | Not planned |
 
 [1] `XrCompositionLayerFlags` are ignored, and assumed to be `XR_COMPOSITION_LAYER_BLEND_TEXTURE_SOURCE_ALPHA_BIT`.
