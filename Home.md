@@ -22,6 +22,8 @@ Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](ht
 
 Once installed, the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu) can be used to switch between PimaxXR and the StreamVR runtime.
 
+![control-center](https://user-images.githubusercontent.com/69611560/173243600-e725ef3e-1433-4f2c-93a6-042ba4bd5cd0.png)
+
 # Removal
 
 To uninstall, please use _Add or remove programs_ and search for "PimaxXR". Make sure to re-enable SteamVR as your OpenXR runtime from the SteamVR _Settings_ -> _Developer_ -> _Set SteamVR as OpenXR runtime_.
