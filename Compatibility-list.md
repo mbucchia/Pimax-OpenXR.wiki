@@ -14,6 +14,8 @@ This list is based on games supporting OpenXR natively (not through OpenComposit
 | Project Cars 2 | No, need parallel projections | - | Yes |
 | rFactor 2 | No, need parallel projections | - | Yes |
 
+Do you have a game working but it's not in the list? Please file an [Issue](https://github.com/mbucchia/Pimax-OpenXR/issues) to let us know!
+
 # Engines
 
 Compatibility may vary from an app to another - see the list above first. This list assumes that the engine is used directly with OpenXR, and not through  OpenComposite.
