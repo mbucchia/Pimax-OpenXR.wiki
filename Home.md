@@ -33,3 +33,7 @@ To uninstall, please use _Add or remove programs_ and search for "PimaxXR". Make
 If you are having issues, please visit the [Issues page](https://github.com/mbucchia/Pimax-OpenXR/issues) to look at existing support requests or to file a new one.
 
 **IMPORTANT**: When filing issues, please make sure to include the `pimax-openxr.log` log file. It can be opened from the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu). Additionally, providing a [[full capture trace|Capturing debug traces]] is greatly helpful. Issues filed without sufficient information will not be addressed.
+
+# Join the discussions
+
+Join the [OpenXR Toolkit's #pimax-technical](https://discord.gg/cTZ3pjuXpk) channel on Discord.
