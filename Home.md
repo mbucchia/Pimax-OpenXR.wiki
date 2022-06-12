@@ -20,7 +20,7 @@ Only the [official OpenXR branch of OpenComposite](https://gitlab.com/znixian/Op
 
 Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](https://github.com/mbucchia/Pimax-OpenXR/releases), under **Assets**.
 
-Once installed, the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu) can be used to switch between PimaxXR and the StreamVR runtime.
+Once installed, the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu) can be used to switch between PimaxXR and the SteamVR runtime.
 
 ![control-center](https://user-images.githubusercontent.com/69611560/173243600-e725ef3e-1433-4f2c-93a6-042ba4bd5cd0.png)
 
