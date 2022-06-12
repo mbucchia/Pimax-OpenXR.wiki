@@ -20,7 +20,7 @@ The following features are not supported:
 
 | Feature | Extension | Status |
 | --- | --- | --- |
-| XrAction (motion controllers support) | - | Not planned |
+| `XrAction`/`XrActionSpace` (motion controllers support) | - | Not planned |
 | Parallel projections | - | Investigating |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
 | Eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
