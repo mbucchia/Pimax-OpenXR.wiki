@@ -6,9 +6,9 @@ This list is based on games supporting OpenXR natively (not through OpenComposit
 | --- | --- | --- | --- |
 | Flight Simulator 2020 | Yes | Yes | No |
 | Digital Combat Simulator | Yes | Yes | Yes |
-| Assetto Corsa Competizione | Yes | Yes | Yes |
+| Assetto Corsa Competizione | Yes | Yes, but FFR disabled | Yes |
 | Assetto Corsa | Yes | Yes | Yes |
-| IL-2 Sturmovik | Yes | Yes | Yes |
+| IL-2 Sturmovik | Yes | Yes, but FFR disabled| Yes |
 | War Thunder | Yes | Yes, but NIS/FSR flickering | No |
 | R.E.A.L mod (CP2077, RDR2)  | Yes | Yes | No |
 | Project Cars 2 | No, need parallel projections | - | Yes |
