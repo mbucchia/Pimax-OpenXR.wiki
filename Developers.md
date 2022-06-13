@@ -12,6 +12,7 @@ The following features/extensions are supported:
 | Direct3D 12 | `XR_KHR_D3D12_enable` | - |
 | Vulkan | `XR_KHR_vulkan_enable`, `XR_KHR_vulkan_enable2` | [5] |
 | Hidden area mesh | `XR_KHR_visibility_mask` | [6] |
+| Parallel projection | - | - |
 | Advanced tracing | - | [7] |
 | Debugging with RenderDoc | - | - |
 | Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
@@ -21,7 +22,6 @@ The following features are not supported:
 | Feature | Extension | Status |
 | --- | --- | --- |
 | `XrAction`/`XrActionSpace` (motion controllers support) | - | Not planned |
-| Parallel projections | - | Investigating |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
 | Eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
 | OpenGL | `XR_KHR_opengl_enable` | Not planned |
