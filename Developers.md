@@ -6,7 +6,7 @@ The following features/extensions are supported:
 | --- | --- | --- |
 | Projection layers | - | [1] |
 | Quad layers | - | [1] [2] |
-| Depth | `XR_KHR_composition_layer_depth` | [3] |
+| Depth submission | `XR_KHR_composition_layer_depth` | [3] |
 | Stage space | - | [4] |
 | Direct3D 11 | `XR_KHR_D3D11_enable` | - |
 | Direct3D 12 | `XR_KHR_D3D12_enable` | - |
