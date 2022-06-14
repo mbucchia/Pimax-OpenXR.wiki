@@ -13,8 +13,8 @@ This list is based on games supporting OpenXR natively (not through OpenComposit
 | R.E.A.L mod (CP2077, RDR2)  | Yes | Yes | No | No |
 | Project Cars 2 | Yes | Yes | Yes | Yes |
 | Subnautica | Yes | Yes | Yes | No |
-| rFactor 2 | Yes | ??? | Yes | Yes |
-| Automobilista 2 | ??? | ??? | Yes | ??? |
+| rFactor 2 | Yes | Yes | Yes | Yes |
+| Automobilista 2 | Yes | Yes | Yes | Yes |
 
 [1] Does not support Fixed Foveated Rendering
 
