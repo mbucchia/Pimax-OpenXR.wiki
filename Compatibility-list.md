@@ -7,17 +7,20 @@ This list is based on games supporting OpenXR natively (not through OpenComposit
 | Flight Simulator 2020 | Yes | Yes | No | No |
 | Digital Combat Simulator | Yes | Yes | Yes | No |
 | Assetto Corsa Competizione | Yes | Yes [1] | Yes | No |
-| Assetto Corsa | Yes | Yes | Yes | No |
+| Assetto Corsa | Yes | Yes [3] | Yes | No |
 | IL-2 Sturmovik | Yes | Yes [1] | Yes | No |
 | War Thunder | Yes | Yes [2] | No | No |
 | R.E.A.L mod (CP2077, RDR2)  | Yes | Yes | No | No |
 | Project Cars 2 | Yes | Yes | Yes | Yes |
 | Subnautica | Yes | Yes | Yes | No |
-| rFactor 2 | ??? | ??? | Yes | Yes |
+| rFactor 2 | Yes | ??? | Yes | Yes |
+| Automobilista 2 | ??? | ??? | Yes | ??? |
 
 [1] Does not support Fixed Foveated Rendering
 
 [2] Does not support NIS/FSR upscaling
+
+[3] OpenXR Toolkit is not supported with CSP
 
 Do you have a game working but it's not in the list? Please file an [Issue](https://github.com/mbucchia/Pimax-OpenXR/issues) to let us know!
 
