@@ -15,6 +15,7 @@ This list is based on games supporting OpenXR natively (not through OpenComposit
 | Subnautica | Yes | Yes | Yes | No |
 | rFactor 2 | Yes | Yes | Yes | Yes |
 | Automobilista 2 | Yes | Yes | Yes | Yes |
+| Euro Truck Simulator 2 | Yes | Yes | Yes | No |
 
 [1] Does not support Fixed Foveated Rendering
 
