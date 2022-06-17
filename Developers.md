@@ -16,7 +16,7 @@ The following features/extensions are supported:
 | Advanced tracing | - | [7] |
 | Debugging with RenderDoc | - | - |
 | Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
-| Motion controller | - | [8] |
+| Motion controllers | - | [8] |
 
 The following features are not supported:
 
