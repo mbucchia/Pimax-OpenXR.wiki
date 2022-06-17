@@ -16,12 +16,12 @@ The following features/extensions are supported:
 | Advanced tracing | - | [7] |
 | Debugging with RenderDoc | - | - |
 | Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
+| Motion controller | - | [8] |
 
 The following features are not supported:
 
 | Feature | Extension | Status |
 | --- | --- | --- |
-| `XrAction`/`XrActionSpace` (motion controllers support) | - | Not planned |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
 | Eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
 | OpenGL | `XR_KHR_opengl_enable` | Not planned |
@@ -39,3 +39,5 @@ The following features are not supported:
 [6] Only `XR_VISIBILITY_MASK_TYPE_HIDDEN_TRIANGLE_MESH_KHR` is supported. Other meshes will be empty.
 
 [7] See [[Capturing debug traces]].
+
+[8] Tested with HTC Vive controllers only. Currently has several limitations such as: no ability to locate controllers relative to the headset and vice-versa (the local or stage space must be used as a base space), no built-in fallback bindings (if the application does not provide HTC Vive or Valve Index bindings).
