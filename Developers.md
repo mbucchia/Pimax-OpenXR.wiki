@@ -40,4 +40,4 @@ The following features are not supported:
 
 [7] See [[Capturing debug traces]].
 
-[8] Tested with HTC Vive controllers only. Currently has several limitations such as: no ability to locate controllers relative to the headset and vice-versa (the local or stage space must be used as a base space), no built-in fallback bindings (if the application does not provide HTC Vive or Valve Index bindings).
+[8] Tested with HTC Vive controllers only. Currently has several limitations such as: - no ability to locate controllers relative to the headset and vice-versa (the local or stage space must be used as a base space), - no built-in fallback bindings (if the application does not provide HTC Vive or Valve Index bindings), - no support for multiple bound sources, - no aim pose offset.
