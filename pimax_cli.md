@@ -1,9 +1,9 @@
-`pimax_cli` is a command-line tool that ships with PimaxXR to control Pitool settings. It can be used even without PimaxXR.
+`pimax_cli` is a command-line tool that ships with PimaxXR to control Pitool settings. It can be used even without PimaxXR. You can use a tool such as [AutoHotkey](https://www.autohotkey.com/) to create shortcuts to invoke the tool.
 
-The tool is installed by PimaxXR under `%ProgramFiles&\PimaxXR` or can be downloaded as a [standalone program](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.2.2/pimax_cli.exe).
+The tool is installed by PimaxXR under `%ProgramFiles%\PimaxXR` or can be downloaded as a [standalone program](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.2.2/pimax_cli.exe).
 
 ```
-usage: pimax_cli.exe<-int|-decimal|-string> <key> [<value>]
+usage: pimax_cli.exe <-int|-decimal|-string> <key> [<value>]
 ```
 
 `pimax_cli` can be used to both query and set Pitool settings, using the configuration strings internal to Pitool.
@@ -18,3 +18,10 @@ usage: pimax_cli.exe<-int|-decimal|-string> <key> [<value>]
 | `steamvr_use_native_fov` | `int` | Enable parallel projections | 0: disabled, 1: enabled |
 
 Some settings will apply immediately, some need to restart the application. Experiment to find out!
+
+Examples:
+
+| What? | Command |
+| --- | --- |
+| Enable Smart smoothing | `pimax_cli -int dbg_asw_enable 1` |
+| Disable Smart smoothing | `pimax_cli -int dbg_asw_enable 0` |
