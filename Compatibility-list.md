@@ -19,12 +19,15 @@ This list is based on games supporting OpenXR natively (not through OpenComposit
 | Dirt Rally 2.0 | Yes | No | Yes | No |
 | Pavlov VR | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
+| iRacing | Yes | No [4] | No [4] | No |
 
 [1] Does not support Fixed Foveated Rendering
 
 [2] Does not support NIS/FSR upscaling
 
 [3] OpenXR Toolkit is not supported with CSP
+
+[4] OpenXR Toolkit is not supported with iRacing in native mode, but can be used with OpenComposite.
 
 Do you have a game working but it's not in the list? Please file an [Issue](https://github.com/mbucchia/Pimax-OpenXR/issues) to let us know!
 
