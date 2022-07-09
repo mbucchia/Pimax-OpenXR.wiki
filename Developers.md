@@ -34,10 +34,10 @@ The following features are not supported:
 
 [4] Floor height for the Stage space is queried from PiTool.
 
-[6] When using `XR_KHR_vulkan_enable`, care must be taken by the application to enable timeline semaphores (append a `VkPhysicalDeviceTimelineSemaphoreFeatures` struct to the call to `vkCreateDevice()`).
+[5] When using `XR_KHR_vulkan_enable`, care must be taken by the application to enable timeline semaphores (append a `VkPhysicalDeviceTimelineSemaphoreFeatures` struct to the call to `vkCreateDevice()`).
 
-[7] Only `XR_VISIBILITY_MASK_TYPE_HIDDEN_TRIANGLE_MESH_KHR` is supported. Other meshes will be empty.
+[6] Only `XR_VISIBILITY_MASK_TYPE_HIDDEN_TRIANGLE_MESH_KHR` is supported. Other meshes will be empty.
 
-[8] See [[Capturing debug traces]].
+[7] See [[Capturing debug traces]].
 
-[9] Tested with HTC Vive and Valve Index controllers. Currently has several limitations such as: - no ability to locate controllers relative to the headset and vice-versa (the local or stage space must be used as a base space), - no support for multiple bound action sources.
+[8] Tested with HTC Vive and Valve Index controllers. Currently has several limitations such as: - no ability to locate controllers relative to the headset and vice-versa (the local or stage space must be used as a base space), - no support for multiple bound action sources.
