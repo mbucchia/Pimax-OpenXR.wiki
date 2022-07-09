@@ -16,7 +16,7 @@ Only the [official OpenXR branch of OpenComposite](https://gitlab.com/znixian/Op
 
 # Installing
 
-**Latest download: [0.2.0](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.2.0/PimaxXR-0.2.0.msi)**
+**Latest download: [0.2.2](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.2.2/PimaxXR-0.2.2.msi)**
 
 Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](https://github.com/mbucchia/Pimax-OpenXR/releases), under **Assets**.
 
