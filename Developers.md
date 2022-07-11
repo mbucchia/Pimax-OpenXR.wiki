@@ -1,5 +1,7 @@
 PimaxXR can be used to develop OpenXR applications without going through SteamVR.
 
+**PimaxXR is not a compliant runtime.** It does not pass the Khronos OpenXR [Conformance Test Suite](https://github.com/KhronosGroup/OpenXR-CTS). When running most applications, this limitation does not matter. However, when developing an OpenXR application exclusively with PimaxXR, there are risks that the application may not operate correctly on other platforms. Therefore it is recommended to always validate applications using a conformant OpenXR runtime.
+
 The following features/extensions are supported:
 
 | Feature | Extension(s) | Notes/Limitations |
