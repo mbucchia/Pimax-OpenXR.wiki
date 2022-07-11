@@ -36,6 +36,6 @@ The following features are not supported:
 
 [5] Only `XR_VISIBILITY_MASK_TYPE_HIDDEN_TRIANGLE_MESH_KHR` is supported. Other meshes will be empty.
 
-[6] See [[Capturing debug traces]].
+[6] Tested with HTC Vive and Valve Index controllers.
 
-[7] Tested with HTC Vive and Valve Index controllers.
+[7] See [[Capturing debug traces]].
