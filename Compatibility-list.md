@@ -37,6 +37,8 @@ Compatibility may vary from an app to another - see the list above first. This l
 
 | Engine | PimaxXR? | OpenXR Toolkit? |
 | --- | --- | --- |
-| Unity 2021 | Yes | Yes, but NIS/FSR crashes |
+| Unity 2021 | Yes | Yes [5] |
 | Unreal 4 | Yes | No |
 | StereoKit | Yes | Yes |
+
+[5] Does not support NIS/FSR upscaling
