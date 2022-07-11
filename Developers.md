@@ -2,7 +2,7 @@ PimaxXR can be used to develop OpenXR applications without going through SteamVR
 
 The following features/extensions are supported:
 
-| Feature | Extension | Notes/Limitations |
+| Feature | Extension(s) | Notes/Limitations |
 | --- | --- | --- |
 | Projection layers | - | [1] |
 | Quad layers | - | [1] [2] |
