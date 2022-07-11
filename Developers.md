@@ -7,12 +7,12 @@ The following features/extensions are supported:
 | Projection layers | - | [1] |
 | Quad layers | - | [1] [2] |
 | Depth submission | `XR_KHR_composition_layer_depth` | [3] |
-| Stage reference space | - | - |
 | Direct3D 11 | `XR_KHR_D3D11_enable` | - |
 | Direct3D 12 | `XR_KHR_D3D12_enable` | - |
 | Vulkan | `XR_KHR_vulkan_enable`, `XR_KHR_vulkan_enable2` | [4] |
 | Hidden area mesh | `XR_KHR_visibility_mask` | [5] |
 | Parallel projection | - | - |
+| Stage reference space | - | - |
 | Motion controllers | - | [6] |
 | Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
 | Advanced tracing | - | [7] |
