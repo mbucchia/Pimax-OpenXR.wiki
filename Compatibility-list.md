@@ -16,7 +16,7 @@ This list is based on games supporting OpenXR natively (not through OpenComposit
 | rFactor 2 | Yes | Yes | Yes | Yes |
 | Automobilista 2 | Yes | Yes | Yes | Yes |
 | Euro Truck Simulator 2 | Yes | Yes | Yes | No |
-| Dirt Rally 2.0 | Yes | No | Yes | No |
+| Dirt Rally 2.0 | Yes | No | Yes | Yes |
 | Pavlov VR | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
 | iRacing | Yes | No [4] | No [4] | No |
