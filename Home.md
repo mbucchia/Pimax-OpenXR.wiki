@@ -1,3 +1,4 @@
+![PimaxXR Runtime](https://raw.githubusercontent.com/wiki/mbucchia/Pimax-OpenXR/banner.png)
 # Welcome to the PimaxXR wiki!
 
 This program is an unofficial OpenXR runtime for Pimax headsets with minimal functionality. It is not produced by Pimax.
@@ -37,3 +38,17 @@ If you are having issues, please visit the [Issues page](https://github.com/mbuc
 # Join the discussions
 
 Join the [OpenXR Toolkit's #pimax-technical](https://discord.gg/cTZ3pjuXpk) channel on Discord.
+
+# Contributors
+
+Logo and icons designed by Smitty.
+
+Special thanks to the following individuals for their contributions:
+
+- Vladimir Dranyonkov
+- Pavel Skakov
+- DJSlane
+
+# Very special thanks
+
+Very special thanks to Pimax for providing me with a Pimax 8KX for development.
