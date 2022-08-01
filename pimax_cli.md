@@ -1,6 +1,6 @@
 `pimax_cli` is a command-line tool that ships with PimaxXR to control Pitool settings. It can be used even without PimaxXR. You can use a tool such as [AutoHotkey](https://www.autohotkey.com/) to create shortcuts to invoke the tool.
 
-The tool is installed by PimaxXR under `%ProgramFiles%\PimaxXR` or can be downloaded as a [standalone program](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.2.2/pimax_cli.exe).
+The tool is installed by PimaxXR under `%ProgramFiles%\PimaxXR` or can be downloaded as a [standalone program](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.2.4/pimax_cli.exe).
 
 ```
 usage: pimax_cli.exe <-int|-decimal|-string> <key> [<value>]
