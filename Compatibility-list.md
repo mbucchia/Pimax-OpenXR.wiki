@@ -2,6 +2,8 @@
 
 This list is based on games supporting OpenXR natively (not through OpenComposite) and on games currently listed in the [OpenComposite compatibility list](https://docs.google.com/spreadsheets/d/1s2SSuRt0oHm91RUZB-R-ef5BrfOtvP_jwDwb6FuMF9Q/edit#gid=2068512515).
 
+More games might be compatible, this is just a list of things confirmed to work!
+
 | Game | PimaxXR? | OpenXR Toolkit? | Need OpenComposite? | Need parallel projection? |
 | --- | --- | --- | --- | --- |
 | Flight Simulator 2020 | Yes | Yes | No | No |
@@ -20,6 +22,7 @@ This list is based on games supporting OpenXR natively (not through OpenComposit
 | Pavlov VR | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
 | iRacing | Yes | No [4] | No [4] | No |
+| X-Plane 12 | Yes | No | Yes | Yes |
 
 [1] Does not support Fixed Foveated Rendering
 
