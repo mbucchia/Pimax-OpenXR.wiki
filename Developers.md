@@ -12,6 +12,7 @@ The following features/extensions are supported:
 | Direct3D 11 | `XR_KHR_D3D11_enable` | - |
 | Direct3D 12 | `XR_KHR_D3D12_enable` | - |
 | Vulkan | `XR_KHR_vulkan_enable`, `XR_KHR_vulkan_enable2` | [4] |
+| OpenGL | `XR_KHR_opengl_enable` | - |
 | Hidden area mesh | `XR_KHR_visibility_mask` | [5] |
 | Parallel projection | - | - |
 | Stage reference space | - | - |
@@ -26,7 +27,6 @@ The following features are not supported:
 | --- | --- | --- |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
 | Eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
-| OpenGL | `XR_KHR_opengl_enable` | Not planned |
 
 [1] `XrCompositionLayerFlags` are ignored, and assumed to be `XR_COMPOSITION_LAYER_BLEND_TEXTURE_SOURCE_ALPHA_BIT`.
 
