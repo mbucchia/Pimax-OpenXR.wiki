@@ -22,6 +22,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Pavlov VR | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
 | iRacing | Yes | No [4] | No [4] | No |
+| X-Plane 11 | Yes | No | Yes | Yes |
 | X-Plane 12 | Yes | No | Yes | Yes |
 
 [1] Does not support Fixed Foveated Rendering
