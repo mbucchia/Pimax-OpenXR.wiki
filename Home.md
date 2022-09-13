@@ -23,7 +23,8 @@ Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](ht
 
 Once installed, the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu) can be used to switch between PimaxXR and the SteamVR runtime.
 
-![control-center](https://user-images.githubusercontent.com/69611560/173243600-e725ef3e-1433-4f2c-93a6-042ba4bd5cd0.png)
+![control-center](https://user-images.githubusercontent.com/69611560/189784947-735510dd-fae4-475c-8c06-9725f6d91c59.png)
+
 
 # Removal
 
