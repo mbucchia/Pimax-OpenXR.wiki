@@ -9,9 +9,9 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Flight Simulator 2020 | Yes | Yes | No | No |
 | Digital Combat Simulator | Yes | Yes | Yes | No |
 | Assetto Corsa Competizione | Yes | Yes | Yes | No |
-| Assetto Corsa | Yes | Yes [3] | Yes | No |
-| IL-2 Sturmovik | Yes | Yes [1] | Yes | No |
-| War Thunder | Yes | Yes [2] | No | No |
+| Assetto Corsa | Yes | Yes [1] | Yes | No |
+| IL-2 Sturmovik | Yes | Yes [2] | Yes | No |
+| War Thunder | Yes | Yes | No | No |
 | R.E.A.L mod (CP2077, RDR2)  | Yes | Yes | No | No |
 | Project Cars 2 | Yes | Yes | Yes | Yes |
 | Subnautica | Yes | Yes | Yes | No |
@@ -21,17 +21,15 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Dirt Rally 2.0 | Yes | No | Yes | Yes |
 | Pavlov VR | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
-| iRacing | Yes | No [4] | Yes | No |
+| iRacing | Yes | No [3] | Yes | No |
 | X-Plane 11 | Yes | No | Yes | Yes |
 | X-Plane 12 | Yes | No | Yes | Yes |
 
-[1] Does not support Fixed Foveated Rendering
+[1] OpenXR Toolkit is not supported with CSP
 
-[2] Does not support NIS/FSR upscaling
+[2] Does not support Fixed Foveated Rendering
 
-[3] OpenXR Toolkit is not supported with CSP
-
-[4] iRacing supports both OpenXR and OpenComposite, but is is not meaningful to use it with OpenComposite and PimaxXR
+[3] iRacing supports both OpenXR and OpenComposite, but is is not meaningful to use it with OpenComposite and PimaxXR
 
 Do you have a game working but it's not in the list? Please file an [Issue](https://github.com/mbucchia/Pimax-OpenXR/issues) to let us know!
 
