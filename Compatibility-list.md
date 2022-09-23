@@ -8,7 +8,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | --- | --- | --- | --- | --- |
 | Flight Simulator 2020 | Yes | Yes | No | No |
 | Digital Combat Simulator | Yes | Yes | Yes | No |
-| Assetto Corsa Competizione | Yes | Yes [1] | Yes | No |
+| Assetto Corsa Competizione | Yes | Yes | Yes | No |
 | Assetto Corsa | Yes | Yes [3] | Yes | No |
 | IL-2 Sturmovik | Yes | Yes [1] | Yes | No |
 | War Thunder | Yes | Yes [2] | No | No |
@@ -21,7 +21,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Dirt Rally 2.0 | Yes | No | Yes | Yes |
 | Pavlov VR | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
-| iRacing | Yes | No [4] | No [4] | No |
+| iRacing | Yes | No [4] | Yes | No |
 | X-Plane 11 | Yes | No | Yes | Yes |
 | X-Plane 12 | Yes | No | Yes | Yes |
 
@@ -31,7 +31,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 
 [3] OpenXR Toolkit is not supported with CSP
 
-[4] OpenXR Toolkit is not supported with iRacing in native mode, but can be used with OpenComposite.
+[4] iRacing supports both OpenXR and OpenComposite, but is is not meaningful to use it with OpenComposite and PimaxXR
 
 Do you have a game working but it's not in the list? Please file an [Issue](https://github.com/mbucchia/Pimax-OpenXR/issues) to let us know!
 
@@ -41,8 +41,7 @@ Compatibility may vary from an app to another - see the list above first. This l
 
 | Engine | PimaxXR? | OpenXR Toolkit? |
 | --- | --- | --- |
-| Unity 2021 | Yes | Yes [5] |
-| Unreal 4 | Yes | No |
+| Unity 2021 | Yes | Yes |
+| Unreal 4 | Yes | Yes |
 | StereoKit | Yes | Yes |
 
-[5] Does not support NIS/FSR upscaling
