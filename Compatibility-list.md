@@ -21,7 +21,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Dirt Rally 2.0 | Yes | No | Yes | Yes |
 | Pavlov VR | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
-| iRacing | Yes | No | Yes | No |
+| iRacing | Yes | Yes | No | No |
 | X-Plane 11 | Yes | No | Yes | Yes |
 | X-Plane 12 | Yes | No | Yes | Yes |
 
