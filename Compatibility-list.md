@@ -21,15 +21,13 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Dirt Rally 2.0 | Yes | No | Yes | Yes |
 | Pavlov VR | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
-| iRacing | Yes | No [3] | Yes | No |
+| iRacing | Yes | No | Yes | No |
 | X-Plane 11 | Yes | No | Yes | Yes |
 | X-Plane 12 | Yes | No | Yes | Yes |
 
 [1] OpenXR Toolkit is not supported with CSP
 
 [2] Does not support Fixed Foveated Rendering
-
-[3] iRacing supports both OpenXR and OpenComposite, but is is not meaningful to use it with OpenComposite and PimaxXR
 
 Do you have a game working but it's not in the list? Please file an [Issue](https://github.com/mbucchia/Pimax-OpenXR/issues) to let us know!
 
