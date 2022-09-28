@@ -18,7 +18,9 @@ The following features/extensions are supported:
 | Stage reference space | - | - |
 | Motion controllers | - | [6] |
 | Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
-| Advanced tracing | - | [7] |
+| Smart Smoothing+ | - | [7] |
+| 32-bit support | - | - |
+| Advanced tracing | - | [8] |
 | Debugging with RenderDoc | - | - |
 
 The following features are not supported:
@@ -40,4 +42,6 @@ The following features are not supported:
 
 [6] Tested with HTC Vive and Valve Index controllers.
 
-[7] See [[Capturing debug traces]].
+[7] Smart Smoothing+ uses the Smart Smoothing capabilities of `pi_server` and enhances it with its own frame timing algorithm.
+
+[8] See [[Capturing debug traces]].
