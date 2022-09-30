@@ -40,4 +40,4 @@ Compatibility may vary from an app to another - see the list above first. This l
 | Unity 2021 | Yes | Yes |
 | Unreal 4 | Yes | Yes |
 | StereoKit | Yes | Yes |
-
+| Godot 4 | Yes | No |
