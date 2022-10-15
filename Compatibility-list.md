@@ -15,6 +15,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Automobilista 2 | Yes | Yes | Yes | Yes |
 | Digital Combat Simulator | Yes | Yes | Yes | No |
 | Dirt Rally 2.0 | Yes | No | Yes | Yes |
+| Elite Dangerous | Yes | Yes | Yes | Yes |
 | Euro Truck Simulator 2 | Yes | Yes | Yes | No |
 | IL-2 Sturmovik | Yes | Yes [3] | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
