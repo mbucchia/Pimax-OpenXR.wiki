@@ -8,6 +8,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | --- | --- | --- | --- | --- |
 | Bonelab | Yes [1] | Yes | No | No |
 | Flight Simulator 2020 | Yes | Yes | No | No |
+| Hubris | Yes | Yes | No | Yes |
 | iRacing | Yes | Yes | No | No |
 | War Thunder | Yes | Yes | No | No |
 | Assetto Corsa | Yes | Yes [2] | Yes | No |
