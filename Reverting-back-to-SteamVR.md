@@ -5,6 +5,8 @@ By default, after installation, PimaxXR becomes your OpenXR runtime. If you woul
 1) Open the _PimaxXR Control Center_ (shortcut is on the Desktop and Start Menu)
 2) Select SteamVR as your runtime
 
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/69611560/210118105-026d2447-a8fa-4ec1-8729-dce73749f503.png">
+
 # Manual method
 
 1) Open _SteamVR_
