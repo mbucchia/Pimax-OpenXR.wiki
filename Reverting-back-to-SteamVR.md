@@ -13,4 +13,4 @@ By default, after installation, PimaxXR becomes your OpenXR runtime. If you woul
 4) Go to _Developer_
 5) Click _Set SteamVR as OpenXR Runtime_
 
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/69611560/210117978-1dacfc74-30eb-4042-9db5-dc2e098e64eb.png">
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/69611560/210117978-1dacfc74-30eb-4042-9db5-dc2e098e64eb.png">
