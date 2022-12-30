@@ -28,8 +28,7 @@ The following features are not supported:
 | Feature | Extension | Status |
 | --- | --- | --- |
 | Finger sensing | `XR_EXT_hand_tracking` | In development |
-| Vive trackers | `XR_HTCX_vive_tracker_interaction` | Planned (Q1 2023) |
-| Extensibility | `XR_PVRX_session_handle` | Planned (Q1 2023) |
+| Vive trackers | `XR_HTCX_vive_tracker_interaction` | In development |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
 | Eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
 
