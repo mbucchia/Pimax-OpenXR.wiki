@@ -15,6 +15,12 @@ See the [[Compatibility list]].
 
 Only the [official OpenXR branch of OpenComposite](https://gitlab.com/znixian/OpenOVR/-/tree/openxr) is supported (the legacy OpenComposite-ACC is not supported).
 
+# Prerequisites
+
+PimaxXR requires the latest [Visual C++ Redistributables](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+
+PimaxXR requires Pitool 1.0.1.284 (or above) or the Pimax Client 1.7.0.2 (or above). Older versions of Pitool may or may not work, there is no guarantee, and compatibility is only assumed with the versions aforementioned.
+
 # Installing
 
 **Latest download: [0.2.8](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.2.8/PimaxXR-0.2.8.msi)**
