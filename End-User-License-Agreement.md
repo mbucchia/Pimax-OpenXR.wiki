@@ -1,6 +1,7 @@
 # END USER LICENSE AGREEMENT
 
 The herein contained End User License Agreement (the "Agreement" or "License" or "EULA") shall be considered a legally binding agreement between you (an individual or an entity, hereinafter "Licensee" or "You" or "Your") and Matthieu Bucchianeri for the use of the specified software: PimaxXR, which may include related printed material, media and any other components and/or software modules, including but not limited to required drivers (the "Product"). Other aspects of the Product may also include, but are not limited to, software updates and any upgrades necessary that Matthieu Bucchianeri may supply to You or make available to You, or that You obtain after the initial copy of the Product, and as such that said items are not accompanied by a separate license agreement or terms of use.
+
 **BY WAY OF THE INSTALLATION, COPYING, DOWNLOADING, ACCESSING OR OTHERWISE USE OF THIS PRODUCT, YOU ARE AGREEING TO BE LEGALLY BOUND BY THE HEREIN CONTAINED TERMS OF THIS LICENSE AGREEMENT. IF YOU DO NOT AGREE TO BE BOUND BY THE TERMS OF THIS EULA, YOU THEN HAVE NO RIGHTS TO THE PRODUCT AND SHOULD THEREFORE NOT INSTALL, COPY, DOWNLOAD, ACCESS NOR USE THE PRODUCT.**
 **THIS PRODUCT IS PROTECTED BY COPYRIGHT LAWS, AS WELL AS ANY OTHER INTELLECTUAL PROPERTY LAWS. THIS PRODUCT IS LICENSED AND NOT SOLD.**
 
