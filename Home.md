@@ -29,8 +29,27 @@ Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](ht
 
 Once installed, the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu) can be used to switch between PimaxXR and the SteamVR runtime.
 
-![control-center](https://user-images.githubusercontent.com/69611560/189784947-735510dd-fae4-475c-8c06-9725f6d91c59.png)
+# Configuration
 
+PimaxXR is ready to use out-of-the-box for OpenXR applications. For OpenVR applications, you may use [OpenComposite](https://mbucchia.github.io/OpenXR-Toolkit/opencomposite.html) to bridge them to OpenXR.
+
+A few options can be tweaked from the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu).
+
+![control-center](https://user-images.githubusercontent.com/69611560/210207018-28315101-a78f-4379-a80b-bbcb17b9742f.png)
+
+- _Recenter headset on startup_: whether to recenter the view at VR application startup. The view can also be recentered in-game, by pressing Ctrl+Alt+Space for 2 seconds, or pressing the motion controller's System button and Trigger for 2 seconds (only for applications with motion controller support).
+
+- _Swap aim/grip poses_ (uncommon): this option can fix incorrect orientation of the motion controllers (eg: when using old versions of OpenComposite).
+
+- _Controller emulation_ (uncommon): this option can force using Windows Mixed Reality or Oculus motion controllers buttons bindings for applications without correct Vive or Index motion controllers bindings.
+
+- _Joystick deadzone_: the size (in percent) of the motion controller joysticks deadzone to avoid drifting when the joystick is at rest.
+
+- _Enable visual playspace guardian_: whether to display a guardian (visual indicator) when moving close or outside of the playspace boundaries.
+  - Guardian _radius_: the radius, in meters, of the playspace, starting from the center position.
+  - Guardian _threshold_: the threshold, in meters, for displaying the guardian when moving close to its boundaries.
+
+- _Enable usage telemetry_: whether to enable anonymous telemetry for the developer of PimaxXR.
 
 # Removal
 
