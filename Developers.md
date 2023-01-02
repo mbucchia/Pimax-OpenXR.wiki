@@ -17,17 +17,18 @@ The following features/extensions are supported:
 | Parallel projection | - | - |
 | Stage reference space | - | - |
 | Motion controllers | - | [6] |
+| Finger sensing (Valve Index) | `XR_EXT_hand_tracking` | - |
+| Playspace guardian | - | [7] |
 | Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
-| Smart Smoothing+ | - | [7] |
+| Smart Smoothing+ | - | [8] |
 | 32-bit support | - | - |
-| Advanced tracing | - | [8] |
+| Advanced tracing | - | [9] |
 | Debugging with RenderDoc | - | - |
 
 The following features are not supported:
 
 | Feature | Extension | Status |
 | --- | --- | --- |
-| Finger sensing | `XR_EXT_hand_tracking` | In development |
 | Vive trackers | `XR_HTCX_vive_tracker_interaction` | In development |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
 | Eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
@@ -44,6 +45,8 @@ The following features are not supported:
 
 [6] Tested with HTC Vive and Valve Index controllers.
 
-[7] Smart Smoothing+ uses the Smart Smoothing capabilities of `pi_server` and enhances it with its own frame timing algorithm.
+[7] Playspace definition is limited to a circular shape.
 
-[8] See [[Capturing debug traces]].
+[8] Smart Smoothing+ uses the Smart Smoothing capabilities of `pi_server` and enhances it with its own frame timing algorithm.
+
+[9] See [[Capturing debug traces]].
