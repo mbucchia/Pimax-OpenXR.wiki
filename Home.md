@@ -51,6 +51,8 @@ A few options can be tweaked from the _PimaxXR Control Center_ application (shor
 
 - _Enable usage telemetry_: whether to enable anonymous telemetry for the developer of PimaxXR.
 
+Other settings may be configured from Pitool or the Pimax client.
+
 # Removal
 
 To uninstall, please use _Add or remove programs_ and search for "PimaxXR". Make sure to re-enable SteamVR as your OpenXR runtime from the SteamVR _Settings_ -> _Developer_ -> _Set SteamVR as OpenXR runtime_ (see [Reverting back to SteamVR](Reverting-back-to-SteamVR)).
