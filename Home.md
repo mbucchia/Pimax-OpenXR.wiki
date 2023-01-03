@@ -39,9 +39,9 @@ A few options can be tweaked from the _PimaxXR Control Center_ application (shor
 
 - _Recenter headset on startup_: whether to recenter the view at VR application startup. The view can also be recentered in-game, by pressing Ctrl+Alt+Space for 2 seconds, or pressing the motion controller's System button and Trigger for 2 seconds (only for applications with motion controller support).
 
-- _Swap aim/grip poses_ (uncommon): this option can fix incorrect orientation of the motion controllers (eg: when using old versions of OpenComposite).
+- _Swap aim/grip poses_ (uncommon): this option can fix incorrect orientation of the motion controllers (eg: when using old versions of OpenComposite). **Leave unchecked if unsure.**
 
-- _Controller emulation_ (uncommon): this option can force using Windows Mixed Reality or Oculus motion controllers buttons bindings for applications without correct Vive or Index motion controllers bindings.
+- _Controller emulation_ (uncommon): this option can force using Windows Mixed Reality or Oculus motion controllers buttons bindings for applications without correct Vive or Index motion controllers bindings. **Leave blank if unsure.**
 
 - _Joystick deadzone_: the size (in percent) of the motion controller joysticks deadzone to avoid drifting when the joystick is at rest.
 
