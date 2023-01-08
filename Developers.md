@@ -30,6 +30,7 @@ The following features are not supported:
 | Feature | Extension | Status |
 | --- | --- | --- |
 | Vive trackers | `XR_HTCX_vive_tracker_interaction` | In development |
+| Mirror window | - | In development |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
 | Eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
 
