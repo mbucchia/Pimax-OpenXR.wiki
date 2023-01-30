@@ -15,7 +15,7 @@ usage: pimax_cli.exe <-int|-decimal|-string> <key> [<value>]
 | `dbg_asw_enable` | int | Enable Smart Smoothing | 0: disabled, 1: enabled |
 | `dbg_force_framerate_divide_by` | int | Enable Compulsive Smoothing | 1: disabled, 2: 1/2, 3: 1/3 |
 | `dbg_hidden_area_enable` | int | Enable hidden area mesh | 0: disabled, 1: enabled |
-| `steamvr_use_native_fov` | int | Enable parallel projections | 0: disabled, 1: enabled |
+| `steamvr_use_native_fov` | int | Enable parallel projections (INVERTED) | 0: enable, 1: disabled |
 
 Some settings will apply immediately, some need to restart the application. Experiment to find out!
 
