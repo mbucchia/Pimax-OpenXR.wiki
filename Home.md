@@ -21,7 +21,9 @@ Only the [official OpenXR branch of OpenComposite](https://gitlab.com/znixian/Op
 
 PimaxXR requires the latest [Visual C++ Redistributables](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
-PimaxXR requires Pitool 1.0.1.284 (or above) or the Pimax Client 1.7.0.2 (or above). Older versions of Pitool may or may not work, there is no guarantee, and compatibility is only assumed with the versions aforementioned.
+**PimaxXR works best with Pitool 1.0.1.281**. Unfortunately, this version of Pitool causes an issue with OpenXR Toolkit, where two vertical black lines are visible when the OpenXR Toolkit overlay is enabled.
+
+When using Pitool 1.0.1.283 (or above) or the Pimax Client 1.7.0.2 (or above), you may experience jitter and/or flickering in menus and/or loading screens.
 
 # Installing
 
@@ -37,7 +39,7 @@ PimaxXR is ready to use out-of-the-box for OpenXR applications. For OpenVR appli
 
 A few options can be tweaked from the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu).
 
-![control-center](https://user-images.githubusercontent.com/69611560/210207018-28315101-a78f-4379-a80b-bbcb17b9742f.png)
+![control-center](https://user-images.githubusercontent.com/69611560/222077939-5880ea9e-2fc3-43b8-91eb-01a7098caa0d.png)
 
 - _Recenter headset on startup_: whether to recenter the view at VR application startup. The view can also be recentered in-game, by pressing Ctrl+Alt+Space for 2 seconds, or pressing the motion controller's System button and Trigger for 2 seconds (only for applications with motion controller support).
 
@@ -50,6 +52,8 @@ A few options can be tweaked from the _PimaxXR Control Center_ application (shor
 - _Enable visual playspace guardian_: whether to display a guardian (visual indicator) when moving close or outside of the playspace boundaries.
   - Guardian _radius_: the radius, in meters, of the playspace, starting from the center position.
   - Guardian _threshold_: the threshold, in meters, for displaying the guardian when moving close to its boundaries.
+
+- _Show mirror window_: whether to open a desktop window that mirrors the view inside the headset. The window opens upon starting an OpenXR application, and can be closed without causing the application to exit.
 
 - _Enable usage telemetry_: whether to enable anonymous telemetry for the developer of PimaxXR.
 
