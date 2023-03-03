@@ -14,11 +14,11 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Assetto Corsa | Yes | Yes [1] | Yes | No |
 | Assetto Corsa Competizione | Yes | Yes | Yes | No |
 | Automobilista 2 | Yes | Yes | Yes | Yes |
-| Digital Combat Simulator | Yes | Yes | Yes | No |
+| Digital Combat Simulator | Yes | No [2] | Yes | No |
 | Dirt Rally 2.0 | Yes | No | Yes | Yes |
 | Elite Dangerous | Yes | Yes | Yes | Yes |
 | Euro Truck Simulator 2 | Yes | Yes | Yes | No |
-| IL-2 Sturmovik | Yes | Yes [2] | Yes | No |
+| IL-2 Sturmovik | Yes | Yes [3] | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
 | Pavlov VR | Yes | Yes | Yes | No |
 | PLAY'A VR Video Player | Yes | Yes | No | No |
@@ -30,7 +30,9 @@ More games might be compatible, this is just a list of things confirmed to work!
 
 [1] OpenXR Toolkit is not supported with CSP
 
-[2] Does not support Fixed Foveated Rendering
+[2] DCS OpenBeta has support for OpenXR without OpenComposite, while DCS stable version requires OpenComposite
+
+[3] Does not support Fixed Foveated Rendering
 
 Do you have a game working but it's not in the list? Please file an [Issue](https://github.com/mbucchia/Pimax-OpenXR/issues) to let us know!
 
