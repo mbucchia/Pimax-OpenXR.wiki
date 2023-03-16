@@ -31,9 +31,10 @@ The following features are not supported:
 
 | Feature | Extension | Status |
 | --- | --- | --- |
+| Crystal eye tracking | `XR_EXT_eye_gaze_interaction` | In development |
 | Vive trackers | `XR_HTCX_vive_tracker_interaction` | In development |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
-| Eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
+| Droolon eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
 
 [1] `XrCompositionLayerQuad::eyeVisibility` is ignored and assumed to be `XR_EYE_VISIBILITY_BOTH`.
 
