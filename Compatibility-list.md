@@ -12,7 +12,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Hubris | Yes | Yes | No | Yes |
 | iRacing | Yes | Yes | No | No |
 | War Thunder | Yes | Yes | No | No |
-| Assetto Corsa | Yes | Yes [2] | Yes | No |
+| Assetto Corsa | Yes | Yes | Yes | No |
 | Assetto Corsa Competizione | Yes | Yes | Yes | No |
 | Automobilista 2 | Yes | Yes | Yes | Yes |
 | Dirt Rally 2.0 | Yes | No | Yes | Yes |
@@ -28,9 +28,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | X-Plane 12 | Yes | No | Yes | Yes |
 | PLAY'A VR Video Player | Yes | Yes | No | No |
 
-[1] DCS OpenBeta has support for OpenXR without OpenComposite, while DCS stable version requires OpenComposite
-
-[2] OpenXR Toolkit is not supported with CSP
+[1] DCS OpenBeta has support for OpenXR without OpenComposite, while DCS stable version requires OpenComposite.
 
 Do you have a game working but it's not in the list? Please file an [Issue](https://github.com/mbucchia/Pimax-OpenXR/issues) to let us know!
 
