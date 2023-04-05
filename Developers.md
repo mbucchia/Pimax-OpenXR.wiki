@@ -32,6 +32,7 @@ The following features are not supported:
 | Feature | Extension | Status |
 | --- | --- | --- |
 | Crystal eye tracking | `XR_EXT_eye_gaze_interaction` | In development |
+| High-density display & foveation | `XR_VARJO_quad_views`, `XR_VARJO_foveated_rendering` | In development |
 | Vive trackers | `XR_HTCX_vive_tracker_interaction` | In development |
 | Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
 | Droolon eye tracking module | `XR_EXT_eye_gaze_interaction` | Not planned |
