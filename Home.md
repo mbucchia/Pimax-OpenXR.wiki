@@ -27,7 +27,7 @@ When using Pitool 1.0.1.283 (or above) or the Pimax Client 1.7.0.2 (or above), y
 
 # Installing
 
-**Latest download: [0.3.2](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.3.2/PimaxXR-0.3.2.msi)**
+**Latest download: [0.3.4](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.3.4/PimaxXR-0.3.4.msi)**
 
 Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](https://github.com/mbucchia/Pimax-OpenXR/releases), under **Assets**.
 
