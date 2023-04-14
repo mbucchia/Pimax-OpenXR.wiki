@@ -11,6 +11,8 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Flight Simulator 2020 | Yes | Yes | No | No |
 | Hubris | Yes | Yes | No | Yes |
 | iRacing | Yes | Yes | No | No |
+| Pavlov VR | Yes [3] | Yes | No [2] | No |
+| PLAY'A VR Video Player | Yes | Yes | No | No |
 | War Thunder | Yes [3] | Yes | No | No |
 | Assetto Corsa | Yes | Yes | Yes | No |
 | Assetto Corsa Competizione | Yes | Yes | Yes | No |
@@ -20,13 +22,11 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Euro Truck Simulator 2 | Yes | Yes | Yes | No |
 | IL-2 Sturmovik | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
-| Pavlov VR | Yes [3] | Yes | No [2] | No |
 | Project Cars 2 | Yes | Yes | Yes | Yes |
 | rFactor 2 | Yes | Yes | Yes | Yes |
 | Subnautica | Yes | Yes | Yes | No |
 | X-Plane 11 | Yes | No | Yes | Yes |
 | X-Plane 12 | Yes | No | Yes | Yes |
-| PLAY'A VR Video Player | Yes | Yes | No | No |
 
 [1] DCS OpenBeta has support for OpenXR without OpenComposite.
 
