@@ -4,16 +4,16 @@ This list is based on games supporting OpenXR natively (not through OpenComposit
 
 More games might be compatible, this is just a list of things confirmed to work!
 
-| Game | PimaxXR? | OpenXR Toolkit? | Need OpenComposite? | Need parallel projection? |
+| Game | PimaxXR? | OpenXR Toolkit? | Need OpenComposite? | Need parallel projection? [1] |
 | --- | --- | --- | --- | --- |
 | Bonelab | Yes | Yes | No | No |
-| Digital Combat Simulator | Yes | Yes | No [1] | No |
+| Digital Combat Simulator | Yes | Yes | No [2] | No |
 | Flight Simulator 2020 | Yes | Yes | No | No |
 | Hubris | Yes | Yes | No | Yes |
 | iRacing | Yes | Yes | No | No |
-| Pavlov VR | Yes [3] | Yes | No [2] | No |
+| Pavlov VR | Yes [4] | Yes | No [3] | No |
 | PLAY'A VR Video Player | Yes | Yes | No | No |
-| War Thunder | Yes [3] | Yes | No | No |
+| War Thunder | Yes [4] | Yes | No | No |
 | Assetto Corsa | Yes | Yes | Yes | No |
 | Assetto Corsa Competizione | Yes | Yes | Yes | No |
 | Automobilista 2 | Yes | Yes | Yes | Yes |
@@ -28,11 +28,13 @@ More games might be compatible, this is just a list of things confirmed to work!
 | X-Plane 11 | Yes | No | Yes | Yes |
 | X-Plane 12 | Yes | No | Yes | Yes |
 
-[1] DCS OpenBeta has support for OpenXR without OpenComposite.
+[1] "Need parallel projection?" is provided as a hint based on reports for certain users. You are encouraged to experiment without parallel projection when in doubt!
 
-[2] Pavlov VR Beta has support for OpenXR without OpenComposite.
+[2] DCS OpenBeta has support for OpenXR without OpenComposite.
 
-[3] Easy Anti-Cheat will flag the Pimax `libpvrclient64.dll` as untrusted. You must download a [signed Pimax client DLL](Signed-Pimax-client-DLLs).
+[3] Pavlov VR Beta has support for OpenXR without OpenComposite.
+
+[4] Easy Anti-Cheat will flag the Pimax `libpvrclient64.dll` as untrusted. You must download a [signed Pimax client DLL](Signed-Pimax-client-DLLs).
 
 Do you have a game working but it's not in the list? Please file an [Issue](https://github.com/mbucchia/Pimax-OpenXR/issues) to let us know!
 
