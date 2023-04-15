@@ -7,6 +7,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Game | PimaxXR? | OpenXR Toolkit? | Need OpenComposite? | Need parallel projection? [1] |
 | --- | --- | --- | --- | --- |
 | Bonelab | Yes | Yes | No | No |
+| Brink Traveler | Yes | Yes | No | No |
 | Digital Combat Simulator | Yes | Yes | No [2] | No |
 | Flight Simulator 2020 | Yes | Yes | No | No |
 | Hubris | Yes | Yes | No | Yes |
