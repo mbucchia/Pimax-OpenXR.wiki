@@ -21,11 +21,13 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Dirt Rally 2.0 | Yes | No | Yes | Yes |
 | Elite Dangerous | Yes | Yes | Yes | Yes |
 | Euro Truck Simulator 2 | Yes | Yes | Yes | No |
+| Fallout 4 VR | Yes | Yes | Yes | No |
 | IL-2 Sturmovik | Yes | Yes | Yes | No |
 | Into the Radius | Yes | No | Yes | No |
 | Project Cars 2 | Yes | Yes | Yes | Yes |
 | rFactor 2 | Yes | Yes | Yes | Yes |
 | Subnautica | Yes | Yes | Yes | No |
+| The Elder Scrolls V: Skyrim VR | Yes | Yes | Yes | Yes |
 | X-Plane 11 | Yes | No | Yes | Yes |
 | X-Plane 12 | Yes | No | Yes | Yes |
 
