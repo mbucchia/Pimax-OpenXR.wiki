@@ -10,6 +10,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Brink Traveler | Yes | Yes | No | No |
 | Digital Combat Simulator | Yes | Yes | No [2] | No |
 | Flight Simulator 2020 | Yes | Yes | No | No |
+| Ghosts of Tabor | Yes [4] | Yes | No | No |
 | Hubris | Yes | Yes | No | Yes |
 | iRacing | Yes | Yes | No | No |
 | Pavlov VR | Yes [4] | Yes | No [3] | No |
