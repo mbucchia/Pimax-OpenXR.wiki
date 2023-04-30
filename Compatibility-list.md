@@ -14,6 +14,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Hubris | Yes | Yes | No | Yes |
 | iRacing | Yes | Yes | No | No |
 | Pavlov VR | Yes [4] | Yes | No [3] | No |
+| Phasmophobia | Yes | Yes | No | No |
 | PLAY'A VR Video Player | Yes | Yes | No | No |
 | War Thunder | Yes [4] | Yes | No | No |
 | Assetto Corsa | Yes | Yes | Yes | No |
