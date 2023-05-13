@@ -26,16 +26,16 @@ The following features/extensions are supported:
 | 32-bit support | - | - |
 | Advanced tracing | - | [7] |
 | Debugging with RenderDoc | - | - |
+| Hand tracking module | `XR_EXT_hand_tracking` | [8] |
 
-The following features are not supported:
+Coming soon:
 
 | Feature | Extension | Status |
 | --- | --- | --- |
-| Crystal eye tracking | `XR_EXT_eye_gaze_interaction` | In development |
-| Droolon eye tracking module | `XR_EXT_eye_gaze_interaction` | In testing |
-| High-density display & foveation | `XR_VARJO_quad_views`, `XR_VARJO_foveated_rendering` | In testing |
+| Crystal eye tracking | `XR_EXT_eye_gaze_interaction` | In validation |
+| Droolon eye tracking module | `XR_EXT_eye_gaze_interaction` | In validation |
+| High-density display & foveation | `XR_VARJO_quad_views`, `XR_VARJO_foveated_rendering` | In validation |
 | Vive trackers | `XR_HTCX_vive_tracker_interaction` | In development |
-| Hand tracking module | `XR_EXT_hand_tracking` | Provided through [Ultraleap API layer](https://github.com/ultraleap/OpenXRHandTracking) |
 
 [1] `XrCompositionLayerQuad::eyeVisibility` is ignored and assumed to be `XR_EYE_VISIBILITY_BOTH`.
 
@@ -50,3 +50,5 @@ The following features are not supported:
 [6] Smart Smoothing+ uses the Smart Smoothing capabilities of `pi_server` and enhances it with its own frame timing algorithm.
 
 [7] See [[Capturing debug traces]].
+
+[8] Provided through [Ultraleap API layer](https://docs.ultraleap.com/openxr/)
