@@ -51,4 +51,4 @@ Coming soon:
 
 [7] See [[Capturing debug traces]].
 
-[8] Provided through [Ultraleap API layer](https://docs.ultraleap.com/openxr/)
+[8] Provided through [Ultraleap API layer](https://docs.ultraleap.com/openxr/).
