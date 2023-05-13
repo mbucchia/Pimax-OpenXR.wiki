@@ -19,14 +19,14 @@ The following features/extensions are supported:
 | Stage reference space | - | - |
 | Motion controllers | - | [4] |
 | Finger sensing (Valve Index) | `XR_EXT_hand_tracking` | - |
+| Hand tracking module | `XR_EXT_hand_tracking` | [8] |
 | Playspace guardian | - | [5] |
-| Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
 | Smart Smoothing+ | - | [6] |
 | Mirror window | - | - |
 | 32-bit support | - | - |
+| Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
 | Advanced tracing | - | [7] |
 | Debugging with RenderDoc | - | - |
-| Hand tracking module | `XR_EXT_hand_tracking` | [8] |
 
 Coming soon:
 
