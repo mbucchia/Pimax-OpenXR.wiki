@@ -8,6 +8,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | --- | --- | --- | --- | --- |
 | Bonelab | Yes | Yes | No | No |
 | Brink Traveler | Yes | Yes | No | No |
+| Contractors | Yes | Yes | No | No |
 | Digital Combat Simulator | Yes | Yes | No [2] | No |
 | Flight Simulator 2020 | Yes | Yes | No | No |
 | Ghosts of Tabor | Yes [4] | Yes | No | No |
