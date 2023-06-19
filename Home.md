@@ -9,6 +9,18 @@ DISCLAIMER: This runtime is not officially conformant per Khronos standards: it 
 
 DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
 
+##### Table of Contents
+
+1. [Compatibility](#compatibility)
+1. [Prerequisites](#prerequisites)
+1. [Installing](#installing)
+1. [Configuration](#configuration)
+1. [Removal](#removal)
+1. [Having issues?](#having-issues)
+1. [Join the discussions](#join-the-discussions)
+1. [Special thanks](#special-thanks)
+1. [Donate](#donate)
+
 # Compatibility
 
 See the [[Compatibility list]].
@@ -73,7 +85,7 @@ If you are having issues, please visit the [Issues page](https://github.com/mbuc
 
 Join the [OpenXR Toolkit's #pimax-technical](https://discord.gg/cTZ3pjuXpk) channel on Discord.
 
-# Contributors
+# Special thanks
 
 Logo and icons designed by Smitty.
 
@@ -84,6 +96,10 @@ Special thanks to the following individuals for their contributions:
 - DJSlane
 - TommyVR
 
-# Very special thanks
+Very special thanks to Pimax for providing me with a Pimax 8KX and a Pimax Crystal for development.
 
-Very special thanks to Pimax for providing me with a Pimax 8KX for development.
+# Donate
+
+Donations are welcome and totally optional. Please use [my GitHub sponsorship page](https://github.com/sponsors/mbucchia) to make one-time or recurring donations!
+
+Thank you!
