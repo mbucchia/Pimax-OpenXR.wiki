@@ -6,6 +6,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 
 | Game | PimaxXR? | OpenXR Toolkit? | Need OpenComposite? | Need parallel projection? [1] |
 | --- | --- | --- | --- | --- |
+| Bear Saber | Yes | Yes | No | Yes |
 | Bonelab | Yes | Yes | No | No |
 | Brink Traveler | Yes | Yes | No | No |
 | Contractors | Yes | Yes | No | No |
@@ -18,6 +19,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Phasmophobia | Yes | Yes | No | No |
 | PLAY'A VR Video Player | Yes | Yes | No | No |
 | War Thunder | Yes [4] | Yes | No | No |
+| Whirligig | Yes | Yes | No | No |
 | Assetto Corsa | Yes | Yes | Yes | No |
 | Assetto Corsa Competizione | Yes | Yes | Yes | No |
 | Automobilista 2 | Yes | Yes | Yes | Yes |
