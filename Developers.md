@@ -20,6 +20,9 @@ The following features/extensions are supported:
 | Motion controllers | - | [4] |
 | Finger sensing (Valve Index) | `XR_EXT_hand_tracking` | - |
 | Hand tracking module | `XR_EXT_hand_tracking` | [8] |
+| Crystal eye tracking | `XR_EXT_eye_gaze_interaction` | - |
+| Droolon eye tracking module | `XR_EXT_eye_gaze_interaction` | - |
+| High-density display & foveation | `XR_VARJO_quad_views`, `XR_VARJO_foveated_rendering` | - |
 | Playspace guardian | - | [5] |
 | Smart Smoothing+ | - | [6] |
 | Mirror window | - | - |
@@ -32,9 +35,6 @@ Coming soon:
 
 | Feature | Extension | Status |
 | --- | --- | --- |
-| Crystal eye tracking | `XR_EXT_eye_gaze_interaction` | In validation |
-| Droolon eye tracking module | `XR_EXT_eye_gaze_interaction` | In validation |
-| High-density display & foveation | `XR_VARJO_quad_views`, `XR_VARJO_foveated_rendering` | In validation |
 | Vive trackers | `XR_HTCX_vive_tracker_interaction` | In development |
 
 [1] `XrCompositionLayerQuad::eyeVisibility` is ignored and assumed to be `XR_EYE_VISIBILITY_BOTH`.
@@ -43,7 +43,7 @@ Coming soon:
 
 [3] Only `XR_VISIBILITY_MASK_TYPE_HIDDEN_TRIANGLE_MESH_KHR` is supported. Other meshes will be empty.
 
-[4] Tested with HTC Vive and Valve Index controllers.
+[4] Tested with HTC Vive, Valve Index and Pimax Crystal controllers.
 
 [5] Playspace definition is limited to a circular shape.
 
