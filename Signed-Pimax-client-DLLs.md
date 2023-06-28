@@ -14,3 +14,4 @@ IMPORTANT: You must use PimaxXR version 0.3.4 or above, and when updating from v
 
 - [Pimax Client 1.9](https://github.com/mbucchia/Pimax-OpenXR/files/11230487/Signed-libPVRClient-PimaxClient-1.9.zip)
 - [Pimax Client 1.10](https://github.com/mbucchia/Pimax-OpenXR/files/11230488/Signed-libPVRClient-PimaxClient-1.10.zip)
+- [Pimax Client 1.11](https://github.com/mbucchia/Pimax-OpenXR/files/11890844/Signed-libPVRClient-PimaxClient-1.11.zip)
