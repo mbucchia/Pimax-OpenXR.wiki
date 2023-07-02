@@ -99,6 +99,7 @@ Special thanks to the following individuals for their contributions:
 - Pavel Skakov
 - DJSlane
 - TommyVR
+- [Omniwhatever](https://www.youtube.com/@Omniwhatever)
 
 Very special thanks to Pimax for providing me with a Pimax 8KX and a Pimax Crystal for development.
 
