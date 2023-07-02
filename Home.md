@@ -33,13 +33,11 @@ Only the [official OpenXR branch of OpenComposite](https://gitlab.com/znixian/Op
 
 PimaxXR requires the latest [Visual C++ Redistributables](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
-**PimaxXR works best with Pitool 1.0.1.281**. Unfortunately, this version of Pitool causes an issue with OpenXR Toolkit, where two vertical black lines are visible when the OpenXR Toolkit overlay is enabled.
-
-When using Pitool 1.0.1.283 (or above) or the Pimax Client 1.7.0.2 (or above), you may experience jitter and/or flickering in menus and/or loading screens.
+**PimaxXR works best with Pimax Client 1.11** and above.
 
 # Installing
 
-**Latest download: [0.3.4](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.3.4/PimaxXR-0.3.4.msi)**
+**Latest download: [0.4.0](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.4.0/PimaxXR-0.4.0.msi)**
 
 Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](https://github.com/mbucchia/Pimax-OpenXR/releases), under **Assets**.
 
@@ -51,11 +49,9 @@ PimaxXR is ready to use out-of-the-box for OpenXR applications. For OpenVR appli
 
 A few options can be tweaked from the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu).
 
-![control-center](https://user-images.githubusercontent.com/69611560/222077939-5880ea9e-2fc3-43b8-91eb-01a7098caa0d.png)
+![control-center](https://github.com/mbucchia/Pimax-OpenXR/assets/69611560/05712e73-fc30-4030-9e0b-bc0e401465e5)
 
 - _Recenter headset on startup_: whether to recenter the view at VR application startup. The view can also be recentered in-game, by pressing Ctrl+Alt+Space for 2 seconds, or pressing the motion controller's System button and Trigger for 2 seconds (only for applications with motion controller support).
-
-- _Swap aim/grip poses_ (uncommon): this option can fix incorrect orientation of the motion controllers (eg: when using old versions of OpenComposite). **Leave unchecked if unsure.**
 
 - _Controller emulation_ (uncommon): this option can force using Windows Mixed Reality or Oculus motion controllers buttons bindings for applications without correct Vive or Index motion controllers bindings. **Leave blank if unsure.**
 
@@ -64,6 +60,14 @@ A few options can be tweaked from the _PimaxXR Control Center_ application (shor
 - _Enable visual playspace guardian_: whether to display a guardian (visual indicator) when moving close or outside of the playspace boundaries.
   - Guardian _radius_: the radius, in meters, of the playspace, starting from the center position.
   - Guardian _threshold_: the threshold, in meters, for displaying the guardian when moving close to its boundaries.
+
+- _Prefer framerate over latency_: whether to maximize GPU utilization even in case where it might increase latency. This is the same as [OpenXR Toolkit Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode).
+
+- _Lock to half framerate_: this option turns on Pimax's "Compulsive Smoothing" (which was removed from the user settings in Pimax Client). It will lock framerate to half of the refresh rate (eg: 45 FPS for 90 Hz) both with and without Smart Smoothing. **This option may affect SteamVR as well**, since Pimax Client settings are global to the system.
+
+- _Allow use of the eye tracker_: whether to allow applications to use eye tracking data. Requires platform support for eye tracking (ie: firmware and software enable eye tracking) and the eye tracker must be calibrated in order for this option to work.
+
+- _Enable Hand Tracking module_: whether to allow applications to use hand tracking data from the Ultraleap Hand Tracking module. Requires the [Ultraleap software](https://developer.leapmotion.com/tracking-software-download) to be installed.
 
 - _Show mirror window_: whether to open a desktop window that mirrors the view inside the headset. The window opens upon starting an OpenXR application, and can be closed without causing the application to exit.
 
