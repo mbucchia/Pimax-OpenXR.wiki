@@ -34,7 +34,6 @@ Coming soon:
 
 | Feature | Extension | Status |
 | --- | --- | --- |
-| High-density display & foveation | `XR_VARJO_quad_views`, `XR_VARJO_foveated_rendering` | Delayed due to Pimax Client issues |
 | Vive trackers | `XR_HTCX_vive_tracker_interaction` | In development |
 
 [1] `XrCompositionLayerQuad::eyeVisibility` is ignored and assumed to be `XR_EYE_VISIBILITY_BOTH`.
