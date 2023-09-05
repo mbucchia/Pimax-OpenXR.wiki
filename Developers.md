@@ -19,11 +19,10 @@ The following features/extensions are supported:
 | Stage reference space | - | - |
 | Motion controllers | - | [4] |
 | Finger sensing (Valve Index) | `XR_EXT_hand_tracking` | - |
-| Hand tracking module | `XR_EXT_hand_tracking` | [8] |
+| Hand tracking module | `XR_EXT_hand_tracking` | [5] |
 | Crystal eye tracking | `XR_EXT_eye_gaze_interaction` | - |
 | Droolon eye tracking module | `XR_EXT_eye_gaze_interaction` | - |
-| Playspace guardian | - | [5] |
-| Smart Smoothing+ | - | [6] |
+| Playspace guardian | - | [6] |
 | Mirror window | - | - |
 | 32-bit support | - | - |
 | Timestamp conversion | `XR_KHR_win32_convert_performance_counter_time` | - |
@@ -44,10 +43,8 @@ Coming soon:
 
 [4] Tested with HTC Vive, Valve Index and Pimax Crystal controllers.
 
-[5] Playspace definition is limited to a circular shape.
+[5] Provided through [Ultraleap API layer](https://docs.ultraleap.com/openxr/).
 
-[6] Smart Smoothing+ uses the Smart Smoothing capabilities of `pi_server` and enhances it with its own frame timing algorithm.
+[6] Playspace definition is limited to a circular shape.
 
 [7] See [[Capturing debug traces]].
-
-[8] Provided through [Ultraleap API layer](https://docs.ultraleap.com/openxr/).
