@@ -33,7 +33,7 @@ Only the [official OpenXR branch of OpenComposite](https://gitlab.com/znixian/Op
 
 PimaxXR requires the latest [Visual C++ Redistributables](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
-**PimaxXR works best with Pimax Client 1.11** and above.
+**PIMAX CLIENT 1.11 OR ABOVE IS REQUIRED - PIMAXXR WILL NOT BE SUPPORTED WITH PITOOL.**
 
 # Installing
 
