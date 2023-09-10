@@ -37,7 +37,7 @@ PimaxXR requires the latest [Visual C++ Redistributables](https://aka.ms/vs/17/r
 
 # Installing
 
-**Latest download: [0.4.0](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.4.0/PimaxXR-0.4.0.msi)**
+**Latest download: [0.4.2](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.4.2/PimaxXR-0.4.2.msi)**
 
 Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](https://github.com/mbucchia/Pimax-OpenXR/releases), under **Assets**.
 
