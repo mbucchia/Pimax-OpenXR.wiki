@@ -7,6 +7,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Game | PimaxXR? | OpenXR Toolkit? | Need OpenComposite? | Need parallel projection? [1] |
 | --- | --- | --- | --- | --- |
 | Bear Saber | Yes | Yes | No | Yes |
+| BeamNG.drive | Yes | No | No | Yes |
 | Bonelab | Yes | Yes | No | No |
 | Brink Traveler | Yes | Yes | No | No |
 | Contractors | Yes [2] | Yes | No | No |
