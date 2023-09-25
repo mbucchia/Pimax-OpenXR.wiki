@@ -37,7 +37,7 @@ PimaxXR requires the latest [Visual C++ Redistributables](https://aka.ms/vs/17/r
 
 # Installing
 
-**Latest download: [0.4.2](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.4.2/PimaxXR-0.4.2.msi)**
+**Latest download: [0.4.4](https://github.com/mbucchia/Pimax-OpenXR/releases/download/0.4.4/PimaxXR-0.4.4.msi)**
 
 Download and run the installer (`PimaxXR-x.y.z.msi`) from the [Releases page](https://github.com/mbucchia/Pimax-OpenXR/releases), under **Assets**.
 
@@ -66,6 +66,8 @@ A few options can be tweaked from the _PimaxXR Control Center_ application (shor
 - _Lock to half framerate_: this option turns on Pimax's "Compulsive Smoothing" (which was removed from the user settings in Pimax Client). It will lock framerate to half of the refresh rate (eg: 45 FPS for 90 Hz) both with and without Smart Smoothing. **This option may affect SteamVR as well**, since Pimax Client settings are global to the system.
 
 - _Allow use of the eye tracker_: whether to allow applications to use eye tracking data. Requires platform support for eye tracking (ie: firmware and software enable eye tracking) and the eye tracker must be calibrated in order for this option to work.
+
+- _Enable Quad Views rendering_: whether to allow applications to use [Quad Views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F). Requires the [Quad-Views-Foveated software](https://github.com/mbucchia/Quad-Views-Foveated/wiki) to be installed.
 
 - _Enable Hand Tracking module_: whether to allow applications to use hand tracking data from the Ultraleap Hand Tracking module. Requires the [Ultraleap software](https://developer.leapmotion.com/tracking-software-download) to be installed.
 
