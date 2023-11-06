@@ -25,9 +25,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 See the [[Compatibility list]].
 
-**Make sure to use the latest version of OpenXR Toolkit and OpenComposite** if you use them.
-
-Only the [official OpenXR branch of OpenComposite](https://gitlab.com/znixian/OpenOVR/-/tree/openxr) is supported (the legacy OpenComposite-ACC is not supported).
+**Make sure to use the latest version of OpenXR Toolkit** if you use it!
 
 # Prerequisites
 
@@ -45,7 +43,7 @@ Once installed, the _PimaxXR Control Center_ application (shortcut on the Deskto
 
 # Configuration
 
-PimaxXR is ready to use out-of-the-box for OpenXR applications. For OpenVR applications, you may use [OpenComposite](https://mbucchia.github.io/OpenXR-Toolkit/opencomposite.html) to bridge them to OpenXR.
+PimaxXR is ready to use out-of-the-box for OpenXR applications.
 
 A few options can be tweaked from the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu).
 
