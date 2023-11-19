@@ -29,12 +29,6 @@ The following features/extensions are supported:
 | Advanced tracing | - | [7] |
 | Debugging with RenderDoc | - | - |
 
-Coming soon:
-
-| Feature | Extension | Status |
-| --- | --- | --- |
-| Vive trackers | `XR_HTCX_vive_tracker_interaction` | In development |
-
 [1] `XrCompositionLayerQuad::eyeVisibility` is ignored and assumed to be `XR_EYE_VISIBILITY_BOTH`.
 
 [2] When using `XR_KHR_vulkan_enable`, care must be taken by the application to enable timeline semaphores (append a `VkPhysicalDeviceTimelineSemaphoreFeatures` struct to the call to `vkCreateDevice()`).
