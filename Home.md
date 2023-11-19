@@ -71,8 +71,6 @@ A few options can be tweaked from the _PimaxXR Control Center_ application (shor
 
 - _Show mirror window_: whether to open a desktop window that mirrors the view inside the headset. The window opens upon starting an OpenXR application, and can be closed without causing the application to exit.
 
-- _Enable usage telemetry_: whether to enable anonymous telemetry for the developer of PimaxXR.
-
 Other settings may be configured from Pitool or the Pimax client.
 
 # Removal
