@@ -16,7 +16,6 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 1. [Installing](#installing)
 1. [Configuration](#configuration)
 1. [Removal](#removal)
-1. [Having issues?](#having-issues)
 1. [Join the discussions](#join-the-discussions)
 1. [Special thanks](#special-thanks)
 1. [Donate](#donate)
@@ -47,7 +46,7 @@ PimaxXR is ready to use out-of-the-box for OpenXR applications.
 
 A few options can be tweaked from the _PimaxXR Control Center_ application (shortcut on the Desktop and available from the Start Menu).
 
-![control-center](https://github.com/mbucchia/Pimax-OpenXR/assets/69611560/05712e73-fc30-4030-9e0b-bc0e401465e5)
+![control-center](https://github.com/mbucchia/Pimax-OpenXR/assets/69611560/f107bf24-bfc3-4be3-872e-33fdcd36da7a)
 
 - _Recenter headset on startup_: whether to recenter the view at VR application startup. The view can also be recentered in-game, by pressing Ctrl+Alt+Space for 2 seconds, or pressing the motion controller's System button and Trigger for 2 seconds (only for applications with motion controller support).
 
@@ -79,7 +78,7 @@ To uninstall, please use _Add or remove programs_ and search for "PimaxXR". Make
 
 # Join the discussions
 
-Join the [OpenXR Toolkit's #pimax-technical](https://discord.gg/cTZ3pjuXpk) channel on Discord.
+Join the [OpenXR Toolkit's #pimaxxr](https://discord.gg/cTZ3pjuXpk) channel on Discord.
 
 # Special thanks
 
