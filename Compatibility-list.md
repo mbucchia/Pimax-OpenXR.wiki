@@ -8,17 +8,21 @@ More games might be compatible, this is just a list of things confirmed to work!
 | --- | --- | --- | --- |
 | Bear Saber | Yes | Yes | Yes |
 | BeamNG.drive | Yes | No | Yes |
+| Blender | Yes | No | No |
 | Bonelab | Yes | Yes | No |
 | Brink Traveler | Yes | Yes | No |
 | Contractors | Yes [2] | Yes | No |
 | Digital Combat Simulator | Yes [3] | Yes | No |
+| Enscape 3D | Yes | No | No |
 | Flight Simulator 2020 | Yes | Yes | No |
 | Hubris | Yes | Yes | Yes |
 | iRacing | Yes | Yes | No |
 | Minecraft for Windows | No [4] | - | - |
+| OpenBrush | Yes | Yes | No |
 | Pavlov VR | Yes | Yes | No |
 | Phasmophobia | Yes | Yes | No |
 | PLAY'A VR Video Player | Yes | Yes | No |
+| theBlu | Yes | Yes | No |
 | War Thunder | Yes | Yes | No |
 | Whirligig | Yes | Yes | No |
 | X-Plane 12 | Yes [5] | Yes | No |
