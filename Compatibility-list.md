@@ -22,6 +22,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Pavlov VR | Yes | Yes | No |
 | Phasmophobia | Yes | Yes | No |
 | PLAY'A VR Video Player | Yes | Yes | No |
+| The 7th Guest VR | Yes | No | No |
 | theBlu | Yes | Yes | No |
 | VAIL | Yes | No | No |
 | War Thunder | Yes | Yes | No |
