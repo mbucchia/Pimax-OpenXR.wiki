@@ -23,6 +23,7 @@ More games might be compatible, this is just a list of things confirmed to work!
 | Phasmophobia | Yes | Yes | No |
 | PLAY'A VR Video Player | Yes | Yes | No |
 | theBlu | Yes | Yes | No |
+| VAIL | Yes | No | No |
 | War Thunder | Yes | Yes | No |
 | Whirligig | Yes | Yes | No |
 | X-Plane 12 | Yes [5] | Yes | No |
