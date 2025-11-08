@@ -96,6 +96,6 @@ Very special thanks to Pimax for providing me with a Pimax 8KX and a Pimax Cryst
 
 # Donate
 
-Donations are welcome and totally optional. Please use [my GitHub sponsorship page](https://github.com/sponsors/mbucchia) to make one-time or recurring donations!
+Donations are welcome and totally optional. You may use [GitHub sponsorship](https://github.com/sponsors/mbucchia) or [Ko-fi](https://ko-fi.com/mbucchia#) to make a donation.
 
 Thank you!
